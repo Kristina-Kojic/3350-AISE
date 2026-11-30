@@ -69,4 +69,7 @@ Actual wins and losses are not reported for static photographs because the oppon
 python webcam_demo.py
 ```
 
-The live application processes camera frames, recommends which hand to remove
+
+The live application processes camera frames, identifies both players' hand gestures, calculates the optimal probabilities, and recommends which hand to retain. After both players withdraw one hand, the application identifies the remaining gestures, determines the winner, and updates the scoreboard.
+
+For detailed camera positioning, application controls, and demonstration instructions, see [LIVE_DEMO.md](LIVE_DEMO.md).
